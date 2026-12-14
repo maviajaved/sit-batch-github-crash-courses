@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agentic AI Quiz</title>
+  <meta name="description" content="Test your knowledge of Agentic AI with this 10-question interactive quiz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <main class="app-shell">
+    <header class="app-header">
+      <p class="eyebrow">Knowledge Check</p>
+      <h1>Agentic AI Quiz</h1>
+      <p class="subtitle">Explore the core ideas behind AI agents — from planning and tools to safety and collaboration.</p>
+    </header>
+
+    <section class="quiz-card" aria-live="polite">
+      <div class="quiz-top">
+        <div class="progress-meta">
+          <span id="progressText" class="progress-text">Question 1 of 10</span>
+          <span id="scoreText" class="score-text">Score: 0</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <div id="quizScreen">
+        <p id="questionCategory" class="question-category">Foundations</p>
+        <h2 id="questionText" class="question-text"></h2>
+        <div id="optionsContainer" class="options" role="radiogroup" aria-label="Answer options"></div>
+
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+
+        <div class="quiz-actions">
+          <button id="nextBtn" class="btn btn-primary" disabled>Next Question</button>
+        </div>
+      </div>
+
+      <div id="resultScreen" class="result-screen hidden">
+        <div class="result-badge" id="resultBadge">Great Job</div>
+        <h2 id="resultTitle">You scored 8/10</h2>
+        <p id="resultMessage" class="result-message"></p>
+
+        <div class="result-stats">
+          <div class="stat">
+            <span class="stat-value" id="finalScore">0</span>
+            <span class="stat-label">Correct</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="finalTotal">10</span>
+            <span class="stat-label">Questions</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="finalPercent">0%</span>
+            <span class="stat-label">Accuracy</span>
+          </div>
+        </div>
+
+        <div id="reviewList" class="review-list"></div>
+
+        <button id="restartBtn" class="btn btn-primary">Restart Quiz</button>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <p>10 questions &middot; Agentic AI fundamentals</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
